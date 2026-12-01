@@ -1,0 +1,328 @@
+﻿:root {
+    --cor-primaria: #1e3a8a;
+    --cor-secundaria: #2563eb;
+    --cor-fundo: #f8fafc;
+    --cor-superficie: #ffffff;
+    --cor-texto: #1e293b;
+    --cor-texto-suave: #64748b;
+    --cor-borda: #e2e8f0;
+    --cor-erro: #dc2626;
+    --cor-sucesso: #16a34a;
+    --cor-boas-vindas-bg: #dbeafe;
+    --cor-destaque-grad: #eff6ff;
+    --sombra: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+body.modo-escuro {
+    --cor-primaria: #60a5fa;
+    --cor-secundaria: #3b82f6;
+    --cor-fundo: #0f172a;
+    --cor-superficie: #1e293b;
+    --cor-texto: #f1f5f9;
+    --cor-texto-suave: #94a3b8;
+    --cor-borda: #334155;
+    --cor-boas-vindas-bg: #1e293b;
+    --cor-destaque-grad: #1e293b;
+    --sombra: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+    transition: background-color 0.25s, color 0.25s;
+}
+
+h1, h2, h3 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--cor-primaria);
+}
+
+.topo {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    padding: 20px 0;
+    box-shadow: var(--sombra);
+}
+
+body.modo-escuro .topo {
+    background-color: #020617;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+.topo-conteudo {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.topo-cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.titulos h1 {
+    color: #ffffff;
+    font-size: 1.8rem;
+}
+
+.titulos h2 {
+    color: #bfdbfe;
+    font-size: 1.1rem;
+    font-weight: 400;
+}
+
+.botao-tema {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+    .botao-tema:hover {
+        background-color: rgba(255, 255, 255, 0.25);
+    }
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+    .menu a {
+        color: #ffffff;
+        text-decoration: none;
+        font-weight: 500;
+        padding: 6px 12px;
+        border-radius: 6px;
+        transition: background-color 0.2s;
+    }
+
+        .menu a:hover {
+            background-color: rgba(255, 255, 255, 0.15);
+        }
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.boas-vindas {
+    background-color: var(--cor-boas-vindas-bg);
+    color: var(--cor-primaria);
+    padding: 12px 18px;
+    border-radius: 8px;
+    border: 1px solid var(--cor-borda);
+    font-weight: 600;
+    text-align: center;
+}
+
+section {
+    background-color: var(--cor-superficie);
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid var(--cor-borda);
+    box-shadow: var(--sombra);
+}
+
+    section h2 {
+        margin-bottom: 15px;
+        font-size: 1.5rem;
+    }
+
+    section p {
+        margin-bottom: 12px;
+    }
+
+.destaque {
+    text-align: center;
+    background: linear-gradient(135deg, var(--cor-destaque-grad) 0%, var(--cor-superficie) 100%);
+}
+
+    .destaque h2 {
+        font-size: 1.9rem;
+    }
+
+.botao {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: var(--cor-secundaria);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+    .botao:hover {
+        background-color: #1d4ed8;
+    }
+
+.sobre {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.cartoes {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.cartao {
+    border: 1px solid var(--cor-borda);
+    border-radius: 10px;
+    padding: 20px;
+    background-color: var(--cor-fundo);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+    .cartao h3 {
+        margin-bottom: 8px;
+        word-break: break-word;
+    }
+
+    .cartao a {
+        color: var(--cor-secundaria);
+        font-weight: 600;
+        text-decoration: none;
+        margin-top: 10px;
+        word-break: break-all;
+    }
+
+        .cartao a:hover {
+            text-decoration: underline;
+        }
+
+.status-api {
+    color: var(--cor-texto-suave);
+    font-weight: 500;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+    .campo label {
+        font-weight: 600;
+    }
+
+    .campo input,
+    .campo textarea {
+        padding: 10px 14px;
+        border: 1px solid var(--cor-borda);
+        border-radius: 8px;
+        background-color: var(--cor-fundo);
+        color: var(--cor-texto);
+        font-size: 1rem;
+        font-family: inherit;
+    }
+
+        .campo input:focus,
+        .campo textarea:focus {
+            outline: none;
+            border-color: var(--cor-secundaria);
+        }
+
+.botao-enviar {
+    background-color: var(--cor-secundaria);
+    color: #ffffff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+    .botao-enviar:hover {
+        background-color: #1d4ed8;
+    }
+
+.erro {
+    color: var(--cor-erro);
+    font-size: 0.85rem;
+}
+
+.confirmacao {
+    color: var(--cor-sucesso);
+    font-weight: 600;
+}
+
+#links a {
+    color: var(--cor-secundaria);
+    font-weight: 600;
+}
+
+.rodape {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 20px;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+body.modo-escuro .rodape {
+    background-color: #020617;
+    border-top: 1px solid var(--cor-borda);
+}
+
+@media (max-width: 768px) {
+    .topo-cabecalho {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sobre {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .menu {
+        justify-content: center;
+    }
+}

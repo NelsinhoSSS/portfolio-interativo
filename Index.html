@@ -1,0 +1,140 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Nelson Abreu Freitas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <div class="topo-conteudo">
+            <div class="topo-cabecalho">
+                <div class="titulos">
+                    <h1>Olá, eu sou Nelson Abreu Freitas</h1>
+                    <h2>Estudante de Aplicações na internet</h2>
+                </div>
+                <button type="button" id="botao-tema" class="botao-tema">Modo Escuro</button>
+            </div>
+            <nav class="menu">
+                <a href="#sobre">Sobre mim</a>
+                <a href="#projeto">Projeto</a>
+                <a href="#sites">Meus sites</a>
+                <a href="#repositorios">Repositórios API</a>
+                <a href="#contato">Contato</a>
+                <a href="#links">Links úteis</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <p id="mensagem-boas-vindas" class="boas-vindas"></p>
+
+        <section class="destaque">
+            <h2>Aprendendo e construindo a web, um projeto de cada vez</h2>
+            <p>
+                Este portfólio é o ponto de partida para reunir meus estudos e
+                projetos em desenvolvimento web.
+            </p>
+            <a class="botao" href="#sites">Ver meus projetos</a>
+        </section>
+
+        <section id="sobre" class="sobre">
+            <div class="sobre-texto">
+                <h2>Sobre mim</h2>
+                <p>
+                    Sou estudante de ciência da computação que já fez diversos sites em forma de trabalho ou para estudar.
+                </p>
+                <p>
+                    Neste portfólio reúno informações sobre mim e os projetos que desenvolvi.
+                </p>
+            </div>
+        </section>
+
+        <section id="projeto">
+            <h2>Apresentação do projeto</h2>
+            <p>
+                <strong>Finalidade:</strong> Este portfólio profissional interativo tem como objetivo apresentar minha trajetória, reunir links de projetos desenvolvidos, exibir repositórios públicos em tempo real e disponibilizar um canal de contato direto para visitantes e recrutadores.
+            </p>
+            <p>
+                <strong>Funcionamento e tecnologias:</strong> A estrutura é construída com HTML5 semântico e estilizada com CSS3 responsivo para computadores e smartphones. O JavaScript gerencia a saudação por horário, a data e hora no rodapé, a alternância entre modo claro e escuro, a validação do formulário de contato e o consumo assíncrono da API REST do GitHub.
+            </p>
+        </section>
+
+        <section id="sites">
+            <h2>Meus outros sites e projetos no GitHub</h2>
+            <ul class="cartoes">
+                <li class="cartao">
+                    <h3>GitHub</h3>
+                    <p>Meu perfil com os repositórios e projetos.</p>
+                    <a href="https://github.com/NelsinhoSSS" target="_blank">github.com/NelsinhoSSS</a>
+                </li>
+                <li class="cartao">
+                    <h3>SSSites</h3>
+                    <p>Um dos sites que desenvolvi.</p>
+                    <a href="https://sssitesss.onrender.com" target="_blank">sssitesss.onrender.com</a>
+                </li>
+                <li class="cartao">
+                    <h3>Diviny</h3>
+                    <p>Outro projeto que desenvolvi.</p>
+                    <a href="https://divinysss.onrender.com" target="_blank">divinysss.onrender.com</a>
+                </li>
+            </ul>
+        </section>
+
+        <section id="repositorios">
+            <h2>Repositórios recentes no GitHub (API)</h2>
+            <p>Lista carregada dinamicamente da API pública do GitHub para o usuário NelsinhoSSS.</p>
+            <p id="status-repositorios" class="status-api">Carregando repositórios...</p>
+            <ul id="lista-repositorios" class="cartoes"></ul>
+        </section>
+
+        <section id="contato">
+            <h2>Entre em contato</h2>
+            <form id="form-contato" novalidate>
+                <div class="campo">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome">
+                    <span class="erro" id="erro-nome"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com">
+                    <span class="erro" id="erro-email"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem"></textarea>
+                    <span class="erro" id="erro-mensagem"></span>
+                </div>
+
+                <button type="submit" class="botao-enviar">Enviar</button>
+                <p id="confirmacao" class="confirmacao" role="status"></p>
+            </form>
+        </section>
+
+        <section id="links">
+            <h2>Links úteis</h2>
+            <p>
+                Quer aprender mais sobre desenvolvimento web? Visite a
+                <a href="https://developer.mozilla.org/pt-BR/" target="_blank">documentação da MDN</a>.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <p id="data-hora"></p>
+        <p>&copy; 2026 Nelson Abreu Freitas. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="Script.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/portfolio-interativo/">
+    <File Path="Index.html" />
+    <File Path="Script.js" />
+    <File Path="style.css" />
+  </Folder>
+</Solution>
